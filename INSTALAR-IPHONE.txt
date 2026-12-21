@@ -1,0 +1,13 @@
+MI CENTRO DE CONTROL — PREPARAR PARA IPHONE
+
+El ZIP incluye index.html, el manifiesto, el service worker y los iconos. Publica
+los archivos del ZIP en la raíz de un repositorio público de GitHub llamado
+   mi-centro-control-iphone. En GitHub, abre Settings > Pages, elige "Deploy from
+   a branch", selecciona la rama main y la carpeta /(root), y guarda. Espera a que
+   GitHub Pages publique la URL HTTPS del sitio.
+En el iPhone, abre esa URL en Safari, toca Compartir y elige "Añadir a pantalla
+   de inicio". Luego abre la app desde el icono.
+
+La app conserva sus datos en el almacenamiento local de ese dispositivo. Haz
+copias con la opción Exportar de la app. Esto crea una PWA instalable; no es una
+app nativa distribuida por el App Store.

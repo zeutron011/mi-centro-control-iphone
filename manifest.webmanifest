@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "Mi Centro de Control",
+  "short_name": "Control OS",
+  "description": "Tu centro personal para estudios, ahorro, finanzas y hábitos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "portrait",
+  "background_color": "#070a12",
+  "theme_color": "#05060b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
